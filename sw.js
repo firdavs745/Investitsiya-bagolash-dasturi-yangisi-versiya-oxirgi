@@ -1,6 +1,6 @@
-const CACHE_NAME = 'ilb-yangi-v1';
+const CACHE_NAME = 'ilb-yangi-v2';
 const ASSETS = [
-  './INVESTITSION_LOYIHALARNI_BAHOLASH.html',
+  './index.html',
   './manifest.json',
   './icon.svg'
 ];
